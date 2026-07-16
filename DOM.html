@@ -5,7 +5,7 @@
     <title>JavaScript Form Validation</title>
  
     <script>
-        function validateForm(event) {
+        document.getElementById("myForm").addEventListener("submit", function(event) {
  
             var fname = document.getElementById("fname").value;
             var lname = document.getElementById("lname").value;
@@ -51,13 +51,13 @@
                 event.preventDefault();
                 return;
             }
-        }
+        });
     </script>
 </head>
  
 <body>
  
-    <form name="myForm" action="/action_page.php" onsubmit="validateForm(event)" method="post">
+    <form name="myForm"  onsubmit="validateForm(event)" method="post">
  
         First Name:
         <input type="text" id="fname" name="fname"><br><br>
